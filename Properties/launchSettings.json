@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "challange_cpf": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7089",
+      "launchBrowser": false
+    }
+  }
+}
